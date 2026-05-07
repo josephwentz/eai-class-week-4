@@ -18,7 +18,7 @@ class WarehouseEnv:
     """
     Minimal, Gymnasium-style warehouse environment.
     - reset() -> observation
-    - step(action) -> observation, reward, terminated, truncated, info
+    - ewastep(action) -> observation, rrd, terminated, truncated, info
 
     Observations are simple dicts containing a small local grid, robot
     position, battery, steps, and global pickup/dropoff locations for
